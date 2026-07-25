@@ -1,0 +1,15 @@
+[project]
+name = "MyLuaGame"
+
+[protection]
+rename_variables = true
+encrypt_strings = true
+encode_numbers = true
+junk_code = true
+flatten_control_flow = false
+
+[randomization]
+seed = "auto"
+
+[output]
+minify = true
