@@ -1,5 +1,5 @@
 [project]
-name = "MyLuaGame"
+name = "AethyrionLUA-Plus-Protected"
 
 [protection]
 rename_variables = true
