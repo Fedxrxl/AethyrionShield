@@ -1,9 +1,7 @@
-# <h1 align="center">AethyrionLUA+</h1>
+# <h1 align="center">Aethyrion Shield</h1>
 
-<p align="center">
-  AethyrionLUA+ is a Python coded ROBLOX-LUA Compilers for Exploit Scripts, it's meant to be Ready-to-use, Fast, Easy, and Simple all while protecting your code from people who wish to steal it.
-</p>
+<p align="center">Aethyrion Shield is a Python coded ROBLOX-LUA Compilers for Exploit Scripts, it's meant to be Ready-to-use, Fast, Easy, and Simple all while protecting your code from people who wish to steal it.</p>
 
-<p align="center">
-  I will post how-to-use this soon and other stuff once v0.1 is created
-</p>
+<h1 align="center"><b>How to Use</b></h1
+<p align="center">Command Prompt: python3 compiler.py input.lua output.lua</p>
+<p align="center">Must end in .lua for input</p>
