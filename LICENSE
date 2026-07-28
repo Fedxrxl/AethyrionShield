@@ -1,21 +1,51 @@
-MIT License
+# Aethyrion Shield Software License
 
-Copyright (c) 2026 Fedxrxl
+**Copyright (c) 2026 Aethyrion. All Rights Reserved.**
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+## 1. Grant of Permission
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Permission is granted to download, install, and use this software for personal, non-commercial purposes only.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+This license grants a limited, revocable, non-exclusive, and non-transferable right to use the software subject to the terms below.
+
+## 2. Restrictions
+
+Without prior written permission from the copyright holder, you may **NOT**:
+
+* Modify, edit, patch, decompile, reverse engineer, or create derivative works of this software.
+* Redistribute, re-upload, mirror, or share the software or any part of it.
+* Sell, sublicense, rent, lease, or otherwise commercially exploit the software.
+* Remove or alter copyright notices, branding, or license information.
+* Claim ownership or authorship of the software.
+* Copy portions of the source code into another project.
+* Use this software or any portion of it to create competing software.
+
+## 3. Ownership
+
+The software, including all source code, assets, documentation, trademarks, logos, and related materials, remains the exclusive property of the copyright holder.
+
+This license grants permission to use the software only. No ownership rights are transferred.
+
+## 4. Commercial Use
+
+Commercial use of this software is strictly prohibited without prior written permission from the copyright holder.
+
+## 5. Warranty Disclaimer
+
+THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+
+The copyright holder shall not be liable for any damages arising from the use or inability to use this software.
+
+## 6. Termination
+
+Any violation of this license immediately terminates all rights granted under it.
+
+Upon termination, all copies of the software must be destroyed or permanently deleted.
+
+## 7. Contact
+
+For licensing inquiries or requests for commercial use, contact the copyright holder.
+
+---
+
+By downloading, copying, or using this software, you acknowledge that you have read, understood, and agree to be bound by the terms of this license.
