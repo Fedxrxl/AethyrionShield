@@ -1,0 +1,10 @@
+{
+  "_comment": "Copy this file to github_config.json, fill in a REAL token below, then run: chmod 600 github_config.json -- the tool refuses to read a config file that isn't locked down to just you.",
+  "token": "ghp_REPLACE_WITH_A_REAL_PERSONAL_ACCESS_TOKEN",
+  "allowed_repos": [
+    "your-github-username/your-repo-name"
+  ],
+  "branch": "main",
+  "committer_name": "Aethyrion Shield",
+  "committer_email": "you@example.com"
+}
